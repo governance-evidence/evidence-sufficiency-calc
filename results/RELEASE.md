@@ -8,9 +8,9 @@ identity below when citing or re-running them.
 | Repository | evidence-sufficiency-calc |
 | Release tag | v0.3.0 |
 | Concept DOI | [10.5281/zenodo.19233930](https://doi.org/10.5281/zenodo.19233930) (always resolves to the latest release) |
-| Version DOI | recorded in `CHANGELOG.md` under `[0.3.0]` once Zenodo mints it |
+| Version DOI | [10.5281/zenodo.21502099](https://doi.org/10.5281/zenodo.21502099) |
 | Entry points | `examples/ieee_cis_demo.py`, `examples/ieee_cis_simulator_sensitivity.py` |
-| Companion repository | governance-drift-toolkit v0.3.0 (`results/ieee_cis_robustness_v32/`) |
+| Companion repository | governance-drift-toolkit v0.3.1 (`results/ieee_cis_robustness_v32/`) |
 
 ## Environment
 

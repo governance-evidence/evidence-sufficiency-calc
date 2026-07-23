@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.3.0] - 2026-07-23
 
+Zenodo release: [10.5281/zenodo.21502099](https://doi.org/10.5281/zenodo.21502099).
+
 ### Added
 
 - `examples/ieee_cis_simulator_sensitivity.py`: one-at-a-time sensitivity study over the

@@ -7,12 +7,28 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-07-23
+
+### Added
+
+- `examples/ieee_cis_simulator_sensitivity.py`: one-at-a-time sensitivity study over the
+  blind-period simulator used by the IEEE-CIS demo, varying the freshness decay constant
+  {0.01, 0.02, 0.04} and the reliability gate threshold {0.10, 0.15, 0.20} with drift
+  specifications and calibration otherwise unchanged. Separates the conclusions that hold across
+  calibrations from those that are threshold-relative.
+- `results/`: the published sensitivity output plus a `RELEASE.md` recording release identity,
+  environment, and reproduction commands for the results shipped with this tag.
+
 ### Changed
 
 - Re-vendored the bundled decision-event schema at v0.3.1 (dereferenceable
   GitHub Pages `$id` and a shared `$defs/boundary_contract`); validation
   semantics and accepted event shapes are unchanged, and the schema
   hash pin is updated to the new bytes.
+- Raised the mypy type-checking target to Python 3.12. numpy 2.5 ships stubs
+  written with PEP 695 `type` statements, which mypy refuses to parse at an
+  older target. Runtime support is unchanged (`requires-python >= 3.11`), and
+  3.11 stays covered by the ruff target version and the CI test matrix.
 
 ## [0.2.1] - 2026-06-13
 

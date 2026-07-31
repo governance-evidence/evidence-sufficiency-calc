@@ -7,6 +7,27 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Fit median imputation statistics on the reference window and apply them forward in
+  `examples/ieee_cis_demo.py`. They were previously fitted on the full 182-day span before the
+  temporal split.
+- Estimate reference reliability by five-fold cross-fitting within the reference window instead of
+  scoring the fitted model on its own training records.
+- Seed the blind-period simulator with the cross-fitted reference F1, 0.126, replacing the
+  resubstitution value 0.133.
+- Renamed `results/ieee_cis_simulator_sensitivity_v32.json` to
+  `results/ieee_cis_simulator_sensitivity.json`. The filename no longer encodes a manuscript
+  revision; release identity is carried by `results/RELEASE.md` and the Zenodo version DOI.
+
+### Notes
+
+- Published checkpoints changed; results produced against 0.3.0 no longer reproduce. The no-drift
+  day-60 checkpoint moves from 0.418 to 0.394, the real-concept checkpoint from 0.242 to 0.229, and
+  the no-drift crossing of 0.5 from day 32 to day 26.
+- `examples/ieee_cis_demo.py` and `examples/ieee_cis_simulator_sensitivity.py` now report the same
+  reference reliability and identical checkpoints.
+
 ## [0.3.0] - 2026-07-23
 
 Zenodo release: [10.5281/zenodo.21502099](https://doi.org/10.5281/zenodo.21502099).

@@ -6,11 +6,11 @@ identity below when citing or re-running them.
 | Field | Value |
 |---|---|
 | Repository | evidence-sufficiency-calc |
-| Release tag | v0.3.0 |
+| Release tag | v0.4.0 |
 | Concept DOI | [10.5281/zenodo.19233930](https://doi.org/10.5281/zenodo.19233930) (always resolves to the latest release) |
-| Version DOI | [10.5281/zenodo.21502099](https://doi.org/10.5281/zenodo.21502099) |
+| Version DOI | pending; recorded once the Zenodo archive for this tag is minted |
 | Entry points | `examples/ieee_cis_demo.py`, `examples/ieee_cis_simulator_sensitivity.py` |
-| Companion repository | governance-drift-toolkit v0.3.1 (`results/ieee_cis_robustness_v32/`) |
+| Companion repository | governance-drift-toolkit v0.4.0 (`results/ieee_cis_robustness/`) |
 
 ## Environment
 
@@ -34,7 +34,7 @@ script. Re-running reproduces the output file byte for byte.
 
 | File | Contents |
 |---|---|
-| `ieee_cis_simulator_sensitivity_v32.json` | Blind-period simulator checkpoints (days 30, 60, 90, 180) for four drift scenarios under one-at-a-time variation of the freshness decay constant and the reliability gate threshold |
+| `ieee_cis_simulator_sensitivity.json` | Blind-period simulator checkpoints (days 30, 60, 90, 180) for four drift scenarios under one-at-a-time variation of the freshness decay constant and the reliability gate threshold |
 
 The base variant reproduces the checkpoint values of `ieee_cis_demo.py`
 exactly; the remaining variants show which conclusions are stable and which

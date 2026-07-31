@@ -169,8 +169,12 @@ def _load_and_split() -> list[pd.DataFrame]:
     df = pd.read_csv(DATA_PATH, usecols=["TransactionDT", "isFraud", *FEATURE_COLS])
     df["day"] = (df["TransactionDT"] - df["TransactionDT"].min()) // SECONDS_PER_DAY
 
+    # Impute from the reference window forward. Fitting the medians on the full
+    # span would let later monitoring windows influence the values used to train
+    # and calibrate the reference pipeline, which is temporal look-ahead.
+    ref = df[df["day"] < WINDOW_DAYS]
     for col in FEATURE_COLS:
-        df[col] = df[col].fillna(df[col].median())
+        df[col] = df[col].fillna(float(ref[col].median()))
 
     total_days = int(df["day"].max()) + 1
     n_win = total_days // WINDOW_DAYS
@@ -423,7 +427,21 @@ def main() -> None:
     from sufficiency.dimensions.representativeness import compute_representativeness
 
     ref_probs = model.predict_proba(x_ref)[:, 1]
-    ref_preds = (ref_probs > 0.5).astype(int)
+
+    # Reference reliability is estimated out-of-sample. Scoring the fitted model
+    # on its own training records would be resubstitution and would overstate
+    # how reliable the reference pipeline is. The pipeline itself still uses the
+    # full-window fit above; only this estimate is cross-fitted.
+    from sklearn.model_selection import StratifiedKFold
+
+    ref_preds = np.zeros(len(y_ref), dtype=int)
+    for tr, te in StratifiedKFold(n_splits=5, shuffle=False).split(x_ref, y_ref):
+        fold = LogisticRegression(
+            max_iter=1000, random_state=SEED, solver="lbfgs", class_weight="balanced"
+        )
+        fold.fit(x_ref[tr], y_ref[tr])
+        ref_preds[te] = (fold.predict_proba(x_ref[te])[:, 1] > 0.5).astype(int)
+
     ref_f1 = float(sk_f1(y_ref, ref_preds))
     ref_c = compute_completeness(len(y_ref), len(ref_df)).value
     ref_r = compute_reliability(y_ref, ref_preds, rng_seed=SEED).value

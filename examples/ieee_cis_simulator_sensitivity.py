@@ -21,16 +21,17 @@ from sufficiency import BlindPeriodSimulator, DriftSpec, DriftType
 from sufficiency._dimensions import COMPLETENESS, FRESHNESS, RELIABILITY, REPRESENTATIVENESS
 from sufficiency.types import GovernanceConfig, SufficiencyThresholds
 
-RESULTS_PATH = Path("results/ieee_cis_simulator_sensitivity_v32.json")
+RESULTS_PATH = Path("results/ieee_cis_simulator_sensitivity.json")
 
-# Calibration from the IEEE-CIS demo reference window (reproduced 2026-07-22).
-# Reliability is the unrounded reference F1 from the stored base signal table
-# (results/ieee_cis_robustness_v32/signals_base_30d_logreg_s42.json in the
-# governance-drift-toolkit repository) so checkpoint values match the demo
-# exactly; C=1.000, P=1.000 as in the demo.
+# Calibration from the IEEE-CIS demo reference window.
+# Reliability is the unrounded out-of-sample reference F1 from the stored base
+# signal table (results/ieee_cis_robustness/signals_base_30d_logreg_s42.json
+# in the governance-drift-toolkit repository), so the simulator starts from an
+# estimate of how reliable the reference pipeline actually is rather than from
+# its performance on its own training records; C=1.000, P=1.000 as in the demo.
 INITIAL = {
     "completeness": 1.000,
-    "reliability": 0.13322343315932472,
+    "reliability": 0.1261443347996671,
     "representativeness": 1.000,
 }
 

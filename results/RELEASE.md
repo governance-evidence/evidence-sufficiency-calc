@@ -6,11 +6,11 @@ identity below when citing or re-running them.
 | Field | Value |
 |---|---|
 | Repository | evidence-sufficiency-calc |
-| Release tag | v0.4.0 |
+| Release tag | v0.4.1 |
 | Concept DOI | [10.5281/zenodo.19233930](https://doi.org/10.5281/zenodo.19233930) (always resolves to the latest release) |
-| Version DOI | [10.5281/zenodo.21718533](https://doi.org/10.5281/zenodo.21718533) |
+| Version DOI | pending; recorded once the Zenodo archive for this tag is minted |
 | Entry points | `examples/ieee_cis_demo.py`, `examples/ieee_cis_simulator_sensitivity.py` |
-| Companion repository | governance-drift-toolkit v0.4.0 (`results/ieee_cis_robustness/`) |
+| Companion repository | governance-drift-toolkit v0.5.0 (`results/ieee_cis_robustness/`) |
 
 ## Environment
 

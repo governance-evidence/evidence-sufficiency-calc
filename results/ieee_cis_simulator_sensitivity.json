@@ -1,7 +1,7 @@
 {
  "initial": {
   "completeness": 1.0,
-  "reliability": 0.1261443347996671,
+  "reliability": 0.1256905256905257,
   "representativeness": 1.0
  },
  "variants": {
@@ -9,20 +9,20 @@
    "no_drift": [
     {
      "day": 30,
-     "S": 0.481,
-     "A": 0.841,
+     "S": 0.48,
+     "A": 0.838,
      "status": "insufficient"
     },
     {
      "day": 60,
-     "S": 0.394,
-     "A": 0.841,
+     "S": 0.392,
+     "A": 0.838,
      "status": "insufficient"
     },
     {
      "day": 90,
-     "S": 0.306,
-     "A": 0.771,
+     "S": 0.305,
+     "A": 0.768,
      "status": "insufficient"
     },
     {
@@ -35,20 +35,20 @@
    "covariate": [
     {
      "day": 30,
-     "S": 0.456,
-     "A": 0.824,
+     "S": 0.455,
+     "A": 0.821,
      "status": "insufficient"
     },
     {
      "day": 60,
-     "S": 0.326,
-     "A": 0.791,
+     "S": 0.324,
+     "A": 0.788,
      "status": "insufficient"
     },
     {
      "day": 90,
-     "S": 0.211,
-     "A": 0.694,
+     "S": 0.21,
+     "A": 0.691,
      "status": "insufficient"
     },
     {
@@ -61,20 +61,20 @@
    "concept_prior": [
     {
      "day": 30,
-     "S": 0.4,
-     "A": 0.706,
+     "S": 0.399,
+     "A": 0.704,
      "status": "insufficient"
     },
     {
      "day": 60,
-     "S": 0.229,
-     "A": 0.505,
+     "S": 0.228,
+     "A": 0.503,
      "status": "insufficient"
     },
     {
      "day": 90,
-     "S": 0.104,
-     "A": 0.278,
+     "S": 0.103,
+     "A": 0.277,
      "status": "insufficient"
     },
     {
@@ -87,20 +87,20 @@
    "mixed": [
     {
      "day": 30,
-     "S": 0.44,
-     "A": 0.788,
+     "S": 0.438,
+     "A": 0.785,
      "status": "insufficient"
     },
     {
      "day": 60,
-     "S": 0.273,
-     "A": 0.646,
+     "S": 0.272,
+     "A": 0.644,
      "status": "insufficient"
     },
     {
      "day": 90,
-     "S": 0.151,
-     "A": 0.468,
+     "S": 0.15,
+     "A": 0.466,
      "status": "insufficient"
     },
     {
@@ -115,20 +115,20 @@
    "no_drift": [
     {
      "day": 30,
-     "S": 0.53,
-     "A": 0.841,
+     "S": 0.528,
+     "A": 0.838,
      "status": "degraded"
     },
     {
      "day": 60,
-     "S": 0.456,
-     "A": 0.841,
+     "S": 0.454,
+     "A": 0.838,
      "status": "insufficient"
     },
     {
      "day": 90,
-     "S": 0.362,
-     "A": 0.771,
+     "S": 0.361,
+     "A": 0.768,
      "status": "insufficient"
     },
     {
@@ -141,20 +141,20 @@
    "covariate": [
     {
      "day": 30,
-     "S": 0.504,
-     "A": 0.824,
+     "S": 0.502,
+     "A": 0.821,
      "status": "degraded"
     },
     {
      "day": 60,
-     "S": 0.384,
-     "A": 0.791,
+     "S": 0.383,
+     "A": 0.788,
      "status": "insufficient"
     },
     {
      "day": 90,
-     "S": 0.261,
-     "A": 0.694,
+     "S": 0.26,
+     "A": 0.691,
      "status": "insufficient"
     },
     {
@@ -167,20 +167,20 @@
    "concept_prior": [
     {
      "day": 30,
-     "S": 0.441,
-     "A": 0.706,
+     "S": 0.439,
+     "A": 0.704,
      "status": "insufficient"
     },
     {
      "day": 60,
-     "S": 0.266,
-     "A": 0.505,
+     "S": 0.265,
+     "A": 0.503,
      "status": "insufficient"
     },
     {
      "day": 90,
-     "S": 0.124,
-     "A": 0.278,
+     "S": 0.123,
+     "A": 0.277,
      "status": "insufficient"
     },
     {
@@ -193,20 +193,20 @@
    "mixed": [
     {
      "day": 30,
-     "S": 0.485,
-     "A": 0.788,
+     "S": 0.484,
+     "A": 0.785,
      "status": "insufficient"
     },
     {
      "day": 60,
-     "S": 0.321,
-     "A": 0.646,
+     "S": 0.32,
+     "A": 0.644,
      "status": "insufficient"
     },
     {
      "day": 90,
-     "S": 0.185,
-     "A": 0.468,
+     "S": 0.184,
+     "A": 0.466,
      "status": "insufficient"
     },
     {
@@ -221,20 +221,20 @@
    "no_drift": [
     {
      "day": 30,
-     "S": 0.419,
-     "A": 0.841,
+     "S": 0.417,
+     "A": 0.838,
      "status": "insufficient"
     },
     {
      "day": 60,
-     "S": 0.341,
-     "A": 0.841,
+     "S": 0.339,
+     "A": 0.838,
      "status": "insufficient"
     },
     {
      "day": 90,
-     "S": 0.274,
-     "A": 0.771,
+     "S": 0.273,
+     "A": 0.768,
      "status": "insufficient"
     },
     {
@@ -247,20 +247,20 @@
    "covariate": [
     {
      "day": 30,
-     "S": 0.395,
-     "A": 0.824,
+     "S": 0.394,
+     "A": 0.821,
      "status": "insufficient"
     },
     {
      "day": 60,
-     "S": 0.276,
-     "A": 0.791,
+     "S": 0.275,
+     "A": 0.788,
      "status": "insufficient"
     },
     {
      "day": 90,
-     "S": 0.182,
-     "A": 0.694,
+     "S": 0.181,
+     "A": 0.691,
      "status": "insufficient"
     },
     {
@@ -273,20 +273,20 @@
    "concept_prior": [
     {
      "day": 30,
-     "S": 0.348,
-     "A": 0.706,
+     "S": 0.346,
+     "A": 0.704,
      "status": "insufficient"
     },
     {
      "day": 60,
-     "S": 0.197,
-     "A": 0.505,
+     "S": 0.196,
+     "A": 0.503,
      "status": "insufficient"
     },
     {
      "day": 90,
      "S": 0.092,
-     "A": 0.278,
+     "A": 0.277,
      "status": "insufficient"
     },
     {
@@ -299,20 +299,20 @@
    "mixed": [
     {
      "day": 30,
-     "S": 0.381,
-     "A": 0.788,
+     "S": 0.38,
+     "A": 0.785,
      "status": "insufficient"
     },
     {
      "day": 60,
-     "S": 0.233,
-     "A": 0.646,
+     "S": 0.232,
+     "A": 0.644,
      "status": "insufficient"
     },
     {
      "day": 90,
      "S": 0.131,
-     "A": 0.468,
+     "A": 0.466,
      "status": "insufficient"
     },
     {
@@ -385,14 +385,14 @@
     },
     {
      "day": 60,
-     "S": 0.343,
-     "A": 0.757,
+     "S": 0.342,
+     "A": 0.754,
      "status": "insufficient"
     },
     {
      "day": 90,
      "S": 0.155,
-     "A": 0.416,
+     "A": 0.415,
      "status": "insufficient"
     },
     {
@@ -411,14 +411,14 @@
     },
     {
      "day": 60,
-     "S": 0.41,
-     "A": 0.969,
+     "S": 0.409,
+     "A": 0.965,
      "status": "insufficient"
     },
     {
      "day": 90,
-     "S": 0.226,
-     "A": 0.702,
+     "S": 0.225,
+     "A": 0.699,
      "status": "insufficient"
     },
     {
@@ -433,20 +433,20 @@
    "no_drift": [
     {
      "day": 30,
-     "S": 0.361,
-     "A": 0.631,
+     "S": 0.36,
+     "A": 0.628,
      "status": "insufficient"
     },
     {
      "day": 60,
-     "S": 0.295,
-     "A": 0.631,
+     "S": 0.294,
+     "A": 0.628,
      "status": "insufficient"
     },
     {
      "day": 90,
-     "S": 0.23,
-     "A": 0.578,
+     "S": 0.229,
+     "A": 0.576,
      "status": "insufficient"
     },
     {
@@ -459,46 +459,46 @@
    "covariate": [
     {
      "day": 30,
-     "S": 0.342,
-     "A": 0.618,
+     "S": 0.341,
+     "A": 0.616,
      "status": "insufficient"
     },
     {
      "day": 60,
-     "S": 0.244,
-     "A": 0.593,
+     "S": 0.243,
+     "A": 0.591,
      "status": "insufficient"
     },
     {
      "day": 90,
-     "S": 0.158,
-     "A": 0.52,
+     "S": 0.157,
+     "A": 0.518,
      "status": "insufficient"
     },
     {
      "day": 180,
      "S": 0.014,
-     "A": 0.093,
+     "A": 0.092,
      "status": "insufficient"
     }
    ],
    "concept_prior": [
     {
      "day": 30,
-     "S": 0.3,
-     "A": 0.53,
+     "S": 0.299,
+     "A": 0.528,
      "status": "insufficient"
     },
     {
      "day": 60,
      "S": 0.171,
-     "A": 0.378,
+     "A": 0.377,
      "status": "insufficient"
     },
     {
      "day": 90,
-     "S": 0.078,
-     "A": 0.208,
+     "S": 0.077,
+     "A": 0.207,
      "status": "insufficient"
     },
     {
@@ -511,20 +511,20 @@
    "mixed": [
     {
      "day": 30,
-     "S": 0.33,
-     "A": 0.591,
+     "S": 0.329,
+     "A": 0.589,
      "status": "insufficient"
     },
     {
      "day": 60,
-     "S": 0.205,
-     "A": 0.484,
+     "S": 0.204,
+     "A": 0.483,
      "status": "insufficient"
     },
     {
      "day": 90,
      "S": 0.113,
-     "A": 0.351,
+     "A": 0.349,
      "status": "insufficient"
     },
     {

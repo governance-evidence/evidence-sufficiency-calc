@@ -7,6 +7,25 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-08-02
+
+### Fixed
+
+- Re-seed the blind-period simulator from governance-drift-toolkit v0.5.0. The
+  seed is the unrounded out-of-sample reference F1 of the base configuration,
+  and it moved from 0.1261443347996671 to 0.1256905256905257 when that
+  repository began cross-fitting the whole reference pipeline instead of the
+  classifier alone. Both values round to 0.126, so the discrepancy was invisible
+  at the precision the accompanying manuscript reports and the simulator was
+  running on a superseded calibration.
+
+### Notes
+
+- Published checkpoints move in the third decimal. The no-drift day-60 value
+  goes from 0.394 to 0.392 and the real-concept value from 0.229 to 0.228; the
+  no-drift crossing of 0.5 moves from day 26 to day 25. Orderings are unchanged.
+- Results produced against 0.4.0 no longer reproduce.
+
 ## [0.4.0] - 2026-07-31
 
 Zenodo release: [10.5281/zenodo.21718533](https://doi.org/10.5281/zenodo.21718533).

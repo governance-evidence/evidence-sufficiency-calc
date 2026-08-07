@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.4.2] - 2026-08-07
 
+Zenodo release: [10.5281/zenodo.21835933](https://doi.org/10.5281/zenodo.21835933).
+
 ### Added
 
 - The release workflow refuses a tag whose version is not recorded in

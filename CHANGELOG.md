@@ -7,7 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Docstrings cite the accompanying manuscript's current table numbers. The
+  drift-impact coefficients correspond to its Table 1, not Table 4.
+- The prior-shift completeness coefficient carries a comment recording that it
+  diverges from that table, which records completeness as unchanged under prior
+  shift unless label arrival is class-conditional. No reported run instantiates
+  `PRIOR_PROBABILITY`; the manuscript discloses the divergence.
+
 ## [0.4.1] - 2026-08-02
+
+Zenodo release: [10.5281/zenodo.21762901](https://doi.org/10.5281/zenodo.21762901).
 
 ### Fixed
 

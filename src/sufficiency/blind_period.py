@@ -2,7 +2,7 @@
 
 Simulates how evidence sufficiency degrades over time when outcome labels
 are delayed. Models three drift types with differentiated impact on
-each evidence quality dimension (Table 4, Paper 14).
+each evidence quality dimension (Table 1 of the accompanying manuscript).
 
 Implementation note
 -------------------
@@ -52,7 +52,7 @@ class _DriftImpact:
     representativeness: float
 
 
-# Table 4 from Paper 14 Section 3.2
+# Table 1 of the accompanying manuscript, Section 3.2
 _DRIFT_IMPACTS: dict[DriftType, _DriftImpact] = {
     DriftType.COVARIATE: _DriftImpact(
         completeness=0.0,
@@ -67,7 +67,12 @@ _DRIFT_IMPACTS: dict[DriftType, _DriftImpact] = {
         representativeness=0.0,  # unchanged
     ),
     DriftType.PRIOR_PROBABILITY: _DriftImpact(
-        completeness=0.6,  # degraded (class composition shifts)
+        # The manuscript's Table 1 records completeness as unchanged under prior
+        # shift unless label arrival is class-conditional. This coefficient
+        # asserts that condition unconditionally and is the one entry that does
+        # not follow the table; no reported run instantiates PRIOR_PROBABILITY,
+        # and the manuscript discloses the divergence under threat T10.
+        completeness=0.6,
         freshness=0.0,
         reliability=0.5,  # moderately degraded
         representativeness=0.5,  # moderately degraded

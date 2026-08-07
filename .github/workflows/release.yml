@@ -18,6 +18,25 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.11"
+      # The distribution version is derived from the tag by setuptools-scm and
+      # cannot disagree with it. These two records are maintained by hand and
+      # can: both froze at 0.3.0 while 0.4.0 and 0.4.1 shipped.
+      - name: Check the tag matches the release records
+        run: |
+          tag="${GITHUB_REF_NAME#v}"
+          cff=$(python -c "import re,pathlib;print(re.search(r'^version: *(\S+)',pathlib.Path('CITATION.cff').read_text(),re.M)[1])")
+          rel=$(python -c "import re,pathlib;print(re.search(r'^\| Release tag \| *v?([^ |]+)',pathlib.Path('results/RELEASE.md').read_text(),re.M)[1])")
+          failed=0
+          for record in "CITATION.cff=$cff" "results/RELEASE.md=$rel"; do
+            file="${record%%=*}"
+            found="${record#*=}"
+            if [ "$found" != "$tag" ]; then
+              echo "::error file=${file}::tag ${GITHUB_REF_NAME} releases ${tag}, ${file} still records ${found}. Update it and retag."
+              failed=1
+            fi
+          done
+          [ "$failed" -eq 0 ] || exit 1
+          echo "tag ${GITHUB_REF_NAME} matches CITATION.cff and results/RELEASE.md"
       - name: Install build tools
         run: pip install build
       - name: Build sdist and wheel

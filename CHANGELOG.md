@@ -7,7 +7,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.2] - 2026-08-07
+
+### Added
+
+- The release workflow refuses a tag whose version is not recorded in
+  `CITATION.cff` and `results/RELEASE.md`. The distribution version comes from
+  the tag and cannot disagree with it; these two records are written by hand
+  and had drifted for two releases before anyone noticed.
+
 ### Fixed
+
+- Citation metadata names the release being cut. `version` had frozen at 0.3.0
+  while 0.4.0 and 0.4.1 shipped, so both archives claim to be a release from
+  July. The root `doi` now carries the concept DOI rather than the previous
+  release's version DOI: it resolves to the latest release, it is correct at
+  the moment the tag is cut, and it needs no follow-up edit once Zenodo mints
+  the archive. Per-release version DOIs stay in `results/RELEASE.md`, where
+  they identify a specific set of published numbers.
 
 - Companion-release references name governance-drift-toolkit v0.5.2 and state
   that the seed they describe was produced at v0.5.0 and is byte-identical

@@ -26,9 +26,10 @@ RESULTS_PATH = Path("results/ieee_cis_simulator_sensitivity.json")
 # Calibration from the IEEE-CIS demo reference window.
 # Reliability is the unrounded out-of-sample reference F1 from the stored base
 # signal table, results/ieee_cis_robustness/signals_base_30d_logreg_s42.json in
-# governance-drift-toolkit v0.5.0. The simulator therefore starts from an
-# estimate of how reliable the reference pipeline actually is rather than from
-# its performance on its own training records; C=1.000, P=1.000 as in the demo.
+# governance-drift-toolkit v0.5.2, where it is byte-identical to the table
+# v0.5.0 produced. The simulator therefore starts from an estimate of how
+# reliable the reference pipeline actually is rather than from its performance
+# on its own training records; C=1.000, P=1.000 as in the demo.
 # The value is pipeline-level cross-fitted; it moved from 0.1261443347996671 in
 # v0.4.0, which cross-fitted only the classifier.
 INITIAL = {

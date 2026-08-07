@@ -9,6 +9,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- Companion-release references name governance-drift-toolkit v0.5.2 and state
+  that the seed they describe was produced at v0.5.0 and is byte-identical
+  through v0.5.2. Both statements are needed: v0.5.0 is where the numbers came
+  from, v0.5.2 is the release the accompanying manuscript cites and the first
+  of the three installable from PyPI.
+
 - Docstrings cite the accompanying manuscript's current table numbers. The
   drift-impact coefficients correspond to its Table 1, not Table 4.
 - The prior-shift completeness coefficient carries a comment recording that it
